@@ -74,3 +74,7 @@
 [브리프](templates/brief.md)를 검수자마다 한 부씩 복사합니다. [지적 처분표](templates/findings.md)와 [회차 기록](templates/round.md)으로 결정을 남깁니다. 경계 사례는 [독립성과 접근 범위](docs/independence.md), [등급과 회차](docs/rounds.md), [처분 예시](docs/disposition.md)를 봅니다.
 
 세부 문서(`docs/`)와 글 틀(`templates/`)은 영어로만 제공됩니다.
+
+## 의견 남기기
+
+써 보셨다면 잘 된 점과 걸린 점을 [Discussions](https://github.com/T7H7N/blind-review-policy/discussions)에 남겨 주세요. 버그는 [Issues](https://github.com/T7H7N/blind-review-policy/issues)로 알려 주세요.

@@ -68,3 +68,7 @@ Count **rounds** separately from **reviewers**. A review of a repaired version m
 ## Files for a review
 
 Copy the [brief](templates/brief.md) once per reviewer. Use the [findings table](templates/findings.md) and [round record](templates/round.md) to preserve the decision. See [independence and access](docs/independence.md), [grading and rounds](docs/rounds.md), and the [worked disposition](docs/disposition.md) for the edge cases.
+
+## Feedback
+
+Tried it? Share what worked and what got in the way in [Discussions](https://github.com/T7H7N/blind-review-policy/discussions). Use [Issues](https://github.com/T7H7N/blind-review-policy/issues) for bugs.
