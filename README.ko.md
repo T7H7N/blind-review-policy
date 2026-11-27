@@ -1,14 +1,23 @@
-# ![소프트웨어 변경을 위한 블라인드 검수](docs/assets/banner.svg)
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner.svg">
+  <img src="docs/assets/banner-light.svg" alt="소프트웨어 변경을 위한 블라인드 검수">
+</picture></h1>
 
 같은 판을 독립적으로 검수하고 지적마다 처분 근거를 남깁니다.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-66538F?style=flat)](LICENSE) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-66538F?style=flat) [![3 templates](https://img.shields.io/badge/templates-3-66538F?style=flat)](templates/)
 
+**[바로 시작](#검수-한-번-돌려-보기)**　·　[English](README.md) · 한국어
+
 ### 무엇을 해결하나요?
 
-- 검수할 판과 충족해야 할 조건을 먼저 고정합니다.
-- 검수자에게 확인할 질문과 허용된 근거를 건넵니다.
-- 관리자는 지적마다 수정·보류·기각과 그 이유를 기록합니다.
+<table>
+<tr>
+  <td width="33%" valign="top"><img src="docs/assets/feature-1.svg" width="30" alt=""><br><strong>검수 대상</strong><br>검수할 판과 충족해야 할 조건을 먼저 고정합니다.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-2.svg" width="30" alt=""><br><strong>검수 질문</strong><br>검수자에게 확인할 질문과 허용된 근거를 건넵니다.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-3.svg" width="30" alt=""><br><strong>처분 기록</strong><br>관리자는 지적마다 수정·보류·기각과 그 이유를 기록합니다.</td>
+</tr>
+</table>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/assets/workflow-compact.svg">
@@ -17,7 +26,12 @@
 
 검수할 판을 고정하고 근거가 담긴 보고를 받은 뒤, 관리자가 지적을 어떻게 처리할지 정합니다.
 
-**[바로 시작](#검수-한-번-돌려-보기)**　·　[English](README.md) · 한국어
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/usage-compact.svg">
+  <img src="docs/assets/usage.svg" alt="검수 서식을 채운 예시.">
+</picture>
+
+입력 A·B·C 중 B가 빠지고 A가 두 번 나온 사례를 근거와 함께 수정 대상으로 기록합니다.
 
 다른 작업이 의존하게 될 설계를 받아들이거나 변경을 내보내기 전에 이 정책을 씁니다. **검수자**(reviewer)는 작성자와 다른 모델 계열을 쓰는, 새로 연 독립 세션의 평가자입니다. 검수자는 검수 대상, 요구 사항, 그리고 그것을 확인하는 데 필요한 근거를 받습니다. 지적 하나하나를 어떻게 처리할지는 관리자가 정합니다.
 

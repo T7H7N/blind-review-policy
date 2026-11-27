@@ -1,1 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="416" height="204" viewBox="0 0 416 204" role="img" aria-labelledby="title desc"><title id="title">blind-review-policy workflow</title><desc id="desc">A frozen revision leads to evidence-backed findings and a maintainer's disposition.</desc><g font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect x="0" y="0" width="416" height="204" rx="14" fill="#101B2C" stroke="none"/><rect x="13" y="11" width="390" height="56" rx="9" fill="#1A293C" stroke="#3C4D60"/><g transform="translate(36 39)"><path d="M-8 -11h12l5 5v17H-8z M4 -11v6h5 M-4 0h8 M-4 5h6" fill="none" stroke="#C5AEFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="60" y="35" font-size="18" fill="#F3F6F8" font-weight="650" >Frozen revision</text><text x="60" y="55" font-size="14" fill="#CED9E3" font-weight="400" >Fix the candidate and its requirements.</text><path d="M36 68 v4" fill="none" stroke="#C5AEFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="13" y="73" width="390" height="56" rx="9" fill="#1A293C" stroke="#3C4D60"/><g transform="translate(36 101)"><path d="M-10 -5v-5h6 M4 -10h6v5 M10 5v5h-6 M-4 10h-6v-5 M-6 0q6 -8 12 0q-6 8 -12 0z" fill="none" stroke="#C5AEFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="60" y="97" font-size="18" fill="#F3F6F8" font-weight="650" >Findings</text><text x="60" y="117" font-size="14" fill="#CED9E3" font-weight="400" >Collect the reports and their evidence.</text><path d="M36 130 v4" fill="none" stroke="#C5AEFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /><rect x="13" y="135" width="390" height="56" rx="9" fill="#1A293C" stroke="#3C4D60"/><g transform="translate(36 163)"><path d="M-10 0l6 6 13 -14" fill="none" stroke="#C5AEFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></g><text x="60" y="159" font-size="18" fill="#F3F6F8" font-weight="650" >Disposition</text><text x="60" y="179" font-size="14" fill="#CED9E3" font-weight="400" >Decide what to fix, defer, or discard.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="504" viewBox="0 0 420 504" role="img" aria-labelledby="title desc">
+<title id="title">Review boundary</title>
+<desc id="desc">The permitted evidence reaches the reviewer. Private discussion and other reports stop at the partition. The maintainer decides each finding.</desc>
+<defs><marker id="arr" markerUnits="userSpaceOnUse" orient="auto" markerWidth="9" markerHeight="10" refX="8" refY="5"><path d="M0 0L8 5L0 10Z" fill="#654499"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" fill="none" stroke="#654499" stroke-width="1.2"/></pattern></defs>
+<rect x="0.5" y="0.5" width="419" height="503" rx="8" fill="#f6f5f1" stroke="#c5c9c3"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="19" y="38" font-size="26" fill="#172529" font-weight="680" >What reaches the reviewer?</text>
+<path d="M19 52H401" fill="none" stroke="#c6cbc5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="19" y="81" font-size="14" fill="#654499" font-weight="700" letter-spacing="1.2">AUTHOR</text>
+<rect x="19" y="99" width="202" height="116" rx="4" fill="#fffefb" stroke="#c6cbc5"/>
+<g transform="translate(34 112)"><path d="M0 0h12l6 6v18H0z M12 0v6h6 M4 11h9 M4 16h9" fill="none" stroke="#654499" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="34" y="163" font-size="20" fill="#172529" font-weight="650" >Frozen revision</text>
+<text x="34" y="186" font-size="16" fill="#45565a" font-weight="400" >Requirements and</text>
+<text x="34" y="207" font-size="16" fill="#45565a" font-weight="400" >permitted evidence</text>
+<rect x="232" y="99" width="169" height="116" rx="4" fill="#eeede9" stroke="#c6cbc5"/>
+<path d="M246 116h8l3 4h13v13h-24z" fill="none" stroke="#45565a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="246" y="163" font-size="19" fill="#172529" font-weight="650" >Private context</text>
+<text x="246" y="186" font-size="16" fill="#45565a" font-weight="400" >Prior discussion</text>
+<text x="246" y="207" font-size="16" fill="#45565a" font-weight="400" >and other reports</text>
+<rect x="19" y="256" width="85" height="13" rx="0" fill="#e9e2f2" stroke="none"/><rect x="19" y="256" width="85" height="13" rx="0" fill="url(#hatch)" stroke="#654499"/>
+<rect x="138" y="256" width="263" height="13" rx="0" fill="#e9e2f2" stroke="none"/><rect x="138" y="256" width="263" height="13" rx="0" fill="url(#hatch)" stroke="#654499"/>
+<path d="M120 215v81" fill="none" stroke="#654499" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M317 215v30" fill="none" stroke="#45565a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M312 240l10 10m0 -10l-10 10" fill="none" stroke="#654499" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round" />
+<g transform="translate(22 312)"><path d="M0 10Q14 -7 28 10Q14 27 0 10Z" fill="none" stroke="#654499" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /><circle cx="14" cy="10" r="4" fill="#654499" stroke="none" stroke-width="1"/></g>
+<text x="67" y="329" font-size="14" fill="#654499" font-weight="700" letter-spacing="1.2">INDEPENDENT REVIEWER</text>
+<text x="21" y="370" font-size="23" fill="#172529" font-weight="650" >Inspect the same snapshot.</text>
+<text x="21" y="397" font-size="18" fill="#45565a" font-weight="400" >Report evidence for each finding.</text>
+<path d="M20 420H400" fill="none" stroke="#c6cbc5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="21" y="454" font-size="20" fill="#172529" font-weight="650" >The maintainer decides</text>
+<text x="21" y="480" font-size="18" fill="#45565a" font-weight="400" >Fix now, defer, or discard.</text>
+</g></svg>

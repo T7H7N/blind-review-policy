@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="458" viewBox="0 0 396 458" role="img" aria-labelledby="title desc">
+<title id="title">Findings form: export check</title>
+<desc id="desc">A success status hid a duplicate A and a missing B. Fix now and compare the IDs and their counts on the repaired revision.</desc>
+<rect x="0.5" y="0.5" width="395" height="457" rx="8" fill="#f6f5f1" stroke="#c5c9c3"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<rect x="10" y="11" width="376" height="435" rx="4" fill="#fffefb" stroke="#c6cbc5"/>
+<rect x="10" y="11" width="376" height="44" rx="4" fill="#e8e3ee" stroke="none"/>
+<g transform="translate(24 21)"><path d="M0 0h12l6 6v18H0z M12 0v6h6 M4 11h9 M4 16h9" fill="none" stroke="#654499" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" /></g>
+<text x="55" y="40" font-size="18" fill="#654499" font-weight="600" font-family="Consolas, monospace">findings.md</text>
+<text x="25" y="91" font-size="24" fill="#172529" font-weight="680" >Accepted item missing</text>
+<text x="25" y="119" font-size="24" fill="#172529" font-weight="680" >from export</text>
+<path d="M25 137H370" fill="none" stroke="#c6cbc5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="25" y="168" font-size="14" fill="#654499" font-weight="700" letter-spacing="1.2">ACCEPTED INPUT</text>
+<text x="210" y="168" font-size="14" fill="#654499" font-weight="700" letter-spacing="1.2">OBSERVED OUTPUT</text>
+<text x="25" y="201" font-size="25" fill="#172529" font-weight="600" font-family="Consolas, monospace">A B C</text>
+<text x="210" y="201" font-size="25" fill="#172529" font-weight="600" font-family="Consolas, monospace">A A C</text>
+<path d="M194 151v57" fill="none" stroke="#c6cbc5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M25 220H370" fill="none" stroke="#c6cbc5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="25" y="248" font-size="15" fill="#45565a" font-weight="650" >Expected</text>
+<text x="25" y="270" font-size="17" fill="#172529" font-weight="400" >Each accepted ID appears once.</text>
+<text x="25" y="301" font-size="15" fill="#45565a" font-weight="650" >Evidence</text>
+<text x="25" y="323" font-size="17" fill="#172529" font-weight="400" >Success reported. B is missing,</text>
+<text x="25" y="345" font-size="17" fill="#172529" font-weight="400" >and A appears twice.</text>
+<rect x="23" y="362" width="350" height="73" rx="4" fill="#e9e2f2" stroke="none"/>
+<text x="36" y="385" font-size="19" fill="#654499" font-weight="700" >Fix now</text>
+<text x="36" y="405" font-size="16" fill="#172529" font-weight="400" >On the repaired revision, compare</text>
+<text x="36" y="425" font-size="16" fill="#172529" font-weight="400" >both IDs and counts.</text>
+</g></svg>

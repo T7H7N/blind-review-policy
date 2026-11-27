@@ -1,21 +1,33 @@
-# ![Blind review for software changes](docs/assets/banner.svg)
+<h1><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner.svg">
+  <img src="docs/assets/banner-light.svg" alt="Blind review for software changes">
+</picture></h1>
 
 Review a fixed revision and record the evidence behind each decision.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-66538F?style=flat)](LICENSE) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-66538F?style=flat) [![3 templates](https://img.shields.io/badge/templates-3-66538F?style=flat)](templates/)
 
+**[Get started](#run-one-review)**　·　English · [한국어](README.ko.md)
+
 ### What it solves
 
-- Freeze the candidate and define what it must do.
-- Give the reviewer a clear question and the permitted evidence.
-- Record what the maintainer will fix, defer, or discard.
+<table>
+<tr>
+  <td width="33%" valign="top"><img src="docs/assets/feature-1.svg" width="30" alt=""><br><strong>Revision</strong><br>Freeze the candidate and define what it must do.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-2.svg" width="30" alt=""><br><strong>Review brief</strong><br>Give the reviewer a clear question and the permitted evidence.</td>
+  <td width="33%" valign="top"><img src="docs/assets/feature-3.svg" width="30" alt=""><br><strong>Disposition</strong><br>Record what the maintainer will fix, defer, or discard.</td>
+</tr>
+</table>
 
 <picture>
   <source media="(max-width: 600px)" srcset="docs/assets/workflow-compact.svg">
   <img src="docs/assets/workflow.svg" alt="A frozen revision leads to evidence-backed findings and a maintainer's disposition.">
 </picture>
 
-**[Get started](#run-one-review)**　·　English · [한국어](README.ko.md)
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/usage-compact.svg">
+  <img src="docs/assets/usage.svg" alt="A filled example from the review forms.">
+</picture>
 
 Use this policy before accepting a design or releasing a change that other work will depend on. A **reviewer** is an evaluator in a fresh, independent session using a model family different from the author's. The reviewer gets the candidate, its requirements, and the evidence needed to check them. The maintainer decides what to do with each finding.
 
