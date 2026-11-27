@@ -1,6 +1,21 @@
-# Blind review for software changes
+# ![Blind review for software changes](docs/assets/banner.svg)
 
-English | [한국어](README.ko.md)
+Review a fixed revision and record the evidence behind each decision.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-66538F?style=flat)](LICENSE) ![Format: Markdown](https://img.shields.io/badge/format-Markdown-66538F?style=flat) [![3 templates](https://img.shields.io/badge/templates-3-66538F?style=flat)](templates/)
+
+### What it solves
+
+- Freeze the candidate and define what it must do.
+- Give the reviewer a clear question and the permitted evidence.
+- Record what the maintainer will fix, defer, or discard.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="docs/assets/workflow-compact.svg">
+  <img src="docs/assets/workflow.svg" alt="A frozen revision leads to evidence-backed findings and a maintainer's disposition.">
+</picture>
+
+**[Get started](#run-one-review)**　·　English · [한국어](README.ko.md)
 
 Use this policy before accepting a design or releasing a change that other work will depend on. A **reviewer** is an evaluator in a fresh, independent session using a model family different from the author's. The reviewer gets the candidate, its requirements, and the evidence needed to check them. The maintainer decides what to do with each finding.
 
