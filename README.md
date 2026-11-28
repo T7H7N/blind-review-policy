@@ -33,6 +33,12 @@ Use this policy before accepting a design or releasing a change that other work 
 
 Changing the interface leaves the underlying model family unchanged. A reviewer from the author's family can share the same blind spots even in a new chat. A subagent can inherit the author's reasoning, and a fresh session can silently load saved project notes. Use a separate family and check what the session actually received. A same-family second opinion can be useful as an ordinary check.
 
+## Compatibility
+
+- **Built with.** Written and used while working in Claude Code (the desktop app's Code tab and the CLI).
+- **Independent of the agent tool.** The repository contains only Markdown: this policy, three documents in `docs/` and three forms in `templates/`. It has no code, hooks or adapters for Claude Code, Codex or any other agent tool.
+- **What you need.** Access to a model family other than the author's, and a way to open a fresh session whose loaded instructions and memory you can inspect.
+
 ## Run one review
 
 Suppose a tool exports every accepted item in a batch. Its public contract is changing to allow interrupted exports to resume. An ordinary operator may miss a step or restart the job. The failure worth looking for first is a success message when an accepted item is missing.
